@@ -37,7 +37,6 @@ rsync -a --delete $DRY --itemize-changes \
 
 [ -n "$DRY" ] && exit 0
 
-touch "$SITE/.nojekyll"
 cd "$SITE"
 git add -A
 if git diff --cached --quiet; then
